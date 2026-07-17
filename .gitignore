@@ -1,6 +1,8 @@
 # Python
 __pycache__/
 *.py[cod]
+*.egg-info/
+build/
 *.so
 .venv/
 venv/
@@ -10,6 +12,13 @@ venv/
 .ruff_cache/
 .coverage
 htmlcov/
+coverage.xml
+junit*.xml
+
+# CI / relatórios
+*.sarif
+plan.txt
+tfplan
 
 # IDE/OS
 .vscode/
@@ -20,6 +29,13 @@ htmlcov/
 *.tfstate
 *.tfstate.*
 crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
 
 # Sonar
 .scannerwork/
+
+# Release (CD) — rascunho de changelog gerado por `make release-plan`,
+# consumido por `make release-apply`/release.yml e nunca versionado.
+CHANGELOG_LATEST.md
